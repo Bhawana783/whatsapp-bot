@@ -1,5 +1,5 @@
 POST http://localhost:2000/send/message
-{is_forwarded: false, message: "Hello",phone: "9198428556@s.whatsapp.net"}
+{is_forwarded: false, message: "Hello",phone: "919709503305@s.whatsapp.net"}
 
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
